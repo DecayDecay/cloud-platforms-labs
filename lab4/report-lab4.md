@@ -1,10 +1,4 @@
-University: ITMO University (https://itmo.ru/ru/) 
-
-Faculty: FTMI
-
 Course: Cloud Platforms as the basis of technology entrepreneurship Year: 2025/2026
-
-Group: U4125
 
 Author: Vasilev Anton
 
